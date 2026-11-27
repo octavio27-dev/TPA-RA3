@@ -1,0 +1,15 @@
+{
+  "info": {
+    "name": "EmpresaPro RA3 - API REST",
+    "description": "Pruebas CRUD del inventario. Inicie backend/server.py antes de ejecutar.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {"name": "Health", "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/health"}},
+    {"name": "Listar productos", "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/productos"}},
+    {"name": "Crear producto", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"codigo\": \"PROD-04\",\n  \"nombre\": \"Audífonos USB\",\n  \"categoria\": \"Periféricos\",\n  \"precio\": 79.9,\n  \"stock\": 12,\n  \"stockMinimo\": 4\n}"}, "url": "http://127.0.0.1:8000/api/productos"}},
+    {"name": "Consultar producto por ID (cambiar 1)", "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/productos/1"}},
+    {"name": "Actualizar producto (cambiar 1)", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"codigo\": \"PROD-01\",\n  \"nombre\": \"Teclado Mecánico RGB actualizado\",\n  \"categoria\": \"Periféricos\",\n  \"precio\": 159.9,\n  \"stock\": 20,\n  \"stockMinimo\": 5\n}"}, "url": "http://127.0.0.1:8000/api/productos/1"}},
+    {"name": "Eliminar producto (cambiar 1)", "request": {"method": "DELETE", "url": "http://127.0.0.1:8000/api/productos/1"}}
+  ]
+}
